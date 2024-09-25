@@ -18,7 +18,7 @@ Robin
 ***
 
 ## Forest fires
-Silver, Kristofer
+Silver
 ***
 
 ## Reusable / Renewable
