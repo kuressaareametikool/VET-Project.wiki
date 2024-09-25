@@ -17,6 +17,8 @@
 
 ## Deforestation and Forest Loss
 `Ken` `Kristofer` `Robin`
+[deforest-Ken.pdf](https://github.com/user-attachments/files/17127514/deforest.pdf)
+
 ***
 
 ## Fossil fuel problem
