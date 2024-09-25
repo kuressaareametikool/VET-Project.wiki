@@ -26,11 +26,11 @@
 ***
 
 ## Reusable / Renewable
-`jürgen`
+`jürgen` `andre`
 ***
 
 ## Dangered animals ETC
-`Emily`Ken
+`Emily`
 ***
 
 ## Ocean issues
