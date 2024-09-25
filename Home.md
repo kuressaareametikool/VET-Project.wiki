@@ -10,7 +10,7 @@
 ***
 
 ## Deforestation and Forest Loss
-`Ken` Kristofer
+`Ken` `Kristofer``
 ***
 
 ## Fossil fuel problem
@@ -38,5 +38,5 @@
 ***
 
 ## Global warming
-`Silver`, `Kristofer`
+`Silver` `Kristofer`
 ***
