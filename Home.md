@@ -10,7 +10,7 @@
 ***
 
 ## Deforestation and Forest Loss
-Ken-Marti1
+`Ken`
 ***
 
 ## Fossil fuel problem
