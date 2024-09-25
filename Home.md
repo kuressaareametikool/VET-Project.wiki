@@ -12,7 +12,6 @@
 `Kätlin`
 `Oliver`
 [Ships and planes Oliver.pdf](https://github.com/user-attachments/files/17127467/Ships.and.planes.Oliver.pdf)
-[planes and ships - Kätlin.pdf](https://github.com/user-attachments/files/17127776/planes.and.ships.-.Katlin.pdf)
 
 ***
 
@@ -37,7 +36,7 @@
 ***
 
 ## Dangered animals ETC
-`Emily` Ken [Dangered animals-Ken.pdf](https://github.com/user-attachments/files/17127753/Dangered.animals-Ken.pdf)
+`Emily` Ken
 
 ***
 
