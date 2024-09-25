@@ -34,7 +34,7 @@ Taaniel
 ***
 
 ## Over consumption
-`kaspar` `Andre`
+`Andre`
 ***
 
 ## Global warming
