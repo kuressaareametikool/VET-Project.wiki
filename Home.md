@@ -11,12 +11,11 @@
 ## Destoryed/Sinked ships and planes
 `Kätlin`
 `Oliver`
-[Ships and planes Oliver.pdf](https://github.com/user-attachments/files/17127467/Ships.and.planes.Oliver.pdf)
-
 ***
 
 ## Deforestation and Forest Loss
 `Ken` `Kristofer` `Robin`
+
 ***
 
 ## Fossil fuel problem
@@ -25,12 +24,14 @@
 
 ## Forest fires
 `Kaspar` `Silver` `Taaniel`
-[Kaspar Forest fires .pdf](https://github.com/user-attachments/files/17127478/Automaattaastesalvestus.Dokument1.pdf)
+[deforest ken.pdf](https://github.com/user-attachments/files/17127499/deforest.pdf)
 
 ***
 
 ## Reusable / Renewable
 `jürgen` `andre`
+[Reusable  Renewable jürgen .pdf](https://github.com/user-attachments/files/17127485/Reusable.Renewable.jurgen.pdf)
+
 ***
 
 ## Dangered animals ETC
@@ -48,6 +49,5 @@
 ***
 
 ## Global warming
-`Silver` 
-[Global warming.pdf](https://github.com/user-attachments/files/17127498/Global.warming.pdf)`Kristofer`
+`Silver` `Kristofer`
 ***
