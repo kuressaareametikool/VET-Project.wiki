@@ -25,6 +25,7 @@
 
 ## Forest fires
 `Kaspar` `Silver` `Taaniel`
+[Automaattaastesalvestus Dokument1.pdf](https://github.com/user-attachments/files/17127478/Automaattaastesalvestus.Dokument1.pdf)
 
 ***
 
