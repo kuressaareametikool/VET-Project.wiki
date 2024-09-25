@@ -9,7 +9,8 @@
 ***
 
 ## Destoryed/Sinked ships and planes
-`Kätlin`
+`Kätlin` [planes and ships.pdf](https://github.com/user-attachments/files/17127812/planes.and.ships.pdf)
+
 `Oliver`
 [Ships and planes Oliver.pdf](https://github.com/user-attachments/files/17127467/Ships.and.planes.Oliver.pdf)
 
