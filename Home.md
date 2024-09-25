@@ -1,10 +1,10 @@
 Welcome to the VET-Project wiki!
 
 
-# Subjects> :
+# Subjects :
 
 
-## Nuclear powerplant maps + information
+## Nuclear power plant maps + information
 
 ***
 
@@ -28,7 +28,7 @@ Welcome to the VET-Project wiki!
 
 ***
 
-> ## Dangered animals ETC
+## Dangered animals ETC
 
 ***
 
