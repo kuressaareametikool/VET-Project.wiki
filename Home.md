@@ -23,7 +23,7 @@
 
 ## Forest fires
 `Kaspar` `Silver` `Taaniel`
-file:///C:/Users/kaspar.truu/AppData/Roaming/Microsoft/Word/Forest%20fires.pdf
+
 ***
 
 ## Reusable / Renewable
