@@ -3,8 +3,6 @@
 
 ## Nuclear power plant maps + information
 `Oliver`
-[Nuclear.pdf](https://github.com/user-attachments/files/17127352/Nuclear.pdf)
-
 ***
 
 ## Destoryed/Sinked ships and planes
@@ -16,11 +14,11 @@
 ***
 
 ## Fossil fuel problem
-`Robin`
+`Robin` `Taaniel`
 ***
 
 ## Forest fires
-`Kaspar`
+`Kaspar` `Silver`
 ***
 
 ## Reusable / Renewable
@@ -36,7 +34,7 @@
 ***
 
 ## Over consumption
-`Andre`
+`Andre``kaspar`
 ***
 
 ## Global warming
