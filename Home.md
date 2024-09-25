@@ -25,7 +25,7 @@
 
 ## Forest fires
 `Kaspar`
-`Silver`
+`Silver`[FOREST FIRE.pdf](https://github.com/user-attachments/files/17127608/FOREST.FIRE.pdf)
 `Taaniel` [Forest Fires.pdf](https://github.com/user-attachments/files/17127529/Forest.Fires.pdf)
 
 ***
