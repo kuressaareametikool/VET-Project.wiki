@@ -10,7 +10,7 @@ Kätlin
 ***
 
 ## Deforestation and Forest Loss
-Ken-Martti
+
 ***
 
 ## Fossil fuel problem
@@ -22,7 +22,7 @@ Silver
 ***
 
 ## Reusable / Renewable
-
+`Andre`
 ***
 
 ## Dangered animals ETC
