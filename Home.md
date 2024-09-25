@@ -70,7 +70,7 @@
 ***
 
 ## Global warming
-`Silver`.
+`Silver`
 [Global warming.pdf](https://github.com/user-attachments/files/17127600/Global.warming.pdf)
  `Kristofer`
 [Global warming.pdf](https://github.com/user-attachments/files/17127825/Global.warming.pdf)
