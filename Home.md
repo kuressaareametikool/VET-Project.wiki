@@ -10,7 +10,7 @@
 ***
 
 ## Deforestation and Forest Loss
-`Ken`
+`Ken` Kristofer
 ***
 
 ## Fossil fuel problem
