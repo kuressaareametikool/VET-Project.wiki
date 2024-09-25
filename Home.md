@@ -17,7 +17,7 @@
 ***
 
 ## Deforestation and Forest Loss
-`Ken`[deforest-Ken.pdf](https://github.com/user-attachments/files/17127747/deforest.pdf) `Kristofer`[Forest loss.pdf](https://github.com/user-attachments/files/17127834/Forest.loss.pdf)
+`Barbie Ken`[deforest-Ken.pdf](https://github.com/user-attachments/files/17127747/deforest.pdf) `Kristofer`[Forest loss.pdf](https://github.com/user-attachments/files/17127834/Forest.loss.pdf)
  `Robin` [Deforestation and forest loss.pdf](https://github.com/user-attachments/files/17127898/Deforestation.and.forest.loss.pdf)
 
 ***
