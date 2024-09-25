@@ -30,11 +30,11 @@
 ***
 
 ## Ocean issues
-`Taaniel`, `Robin`
+`Taaniel`
 ***
 
 ## Over consumption
-`Andre`
+`Andre``kaspar`
 ***
 
 ## Global warming
