@@ -42,7 +42,8 @@
 
 ## Ocean issues
 `Taaniel` [Ocean Issues.pdf](https://github.com/user-attachments/files/17127526/Ocean.Issues.pdf)
-`Kätlin`
+`Kätlin` [Ocean issues.pdf](https://github.com/user-attachments/files/17127799/Ocean.issues.pdf)
+
 ***
 
 ## Over consumption
