@@ -20,7 +20,8 @@
 ***
 
 ## Fossil fuel problem
-`Robin` `Emily`
+`Robin`[Fossil fuel problems.pdf](https://github.com/user-attachments/files/17127761/Fossil.fuel.problems.pdf) `Emily`
+
 ***
 
 ## Forest fires
