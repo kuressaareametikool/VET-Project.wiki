@@ -11,6 +11,8 @@
 ## Destoryed/Sinked ships and planes
 `Kätlin`
 `Oliver`
+[Ships and planes Oliver.pdf](https://github.com/user-attachments/files/17127467/Ships.and.planes.Oliver.pdf)
+
 ***
 
 ## Deforestation and Forest Loss
@@ -28,8 +30,6 @@
 
 ## Reusable / Renewable
 `jürgen` `andre`
-[Reusable  Renewable jürgen .pdf](https://github.com/user-attachments/files/17127485/Reusable.Renewable.jurgen.pdf)
-
 ***
 
 ## Dangered animals ETC
@@ -47,5 +47,6 @@
 ***
 
 ## Global warming
-`Silver` `Kristofer`
+`Silver` 
+[Global warming.pdf](https://github.com/user-attachments/files/17127498/Global.warming.pdf)`Kristofer`
 ***
