@@ -44,7 +44,7 @@
 ## Ocean issues
 `Taaniel` [Ocean Issues.pdf](https://github.com/user-attachments/files/17127526/Ocean.Issues.pdf)
 
-`Kätlin` [Ocean issues.pdf](https://github.com/user-attachments/files/17127799/Ocean.issues.pdf)
+`Kätlin` [Ocean issues Kätlin.pdf](https://github.com/user-attachments/files/17127799/Ocean.issues.pdf)
 
 ***
 
