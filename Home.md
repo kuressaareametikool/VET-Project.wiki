@@ -16,7 +16,7 @@
 ***
 
 ## Deforestation and Forest Loss
-`Ken` `Kristofer` `Robin`
+`Ken`[deforest-Ken.pdf](https://github.com/user-attachments/files/17127747/deforest.pdf) `Kristofer` `Robin`
 ***
 
 ## Fossil fuel problem
@@ -35,7 +35,8 @@
 ***
 
 ## Dangered animals ETC
-`Emily` Ken
+`Emily` Ken [Dangered animals-Ken.pdf](https://github.com/user-attachments/files/17127753/Dangered.animals-Ken.pdf)
+
 ***
 
 ## Ocean issues
