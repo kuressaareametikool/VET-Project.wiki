@@ -18,7 +18,7 @@
 ***
 
 ## Forest fires
-`Kaspar`
+`Kaspar` `Silver`
 ***
 
 ## Reusable / Renewable
