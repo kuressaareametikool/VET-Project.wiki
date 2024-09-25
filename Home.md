@@ -18,11 +18,11 @@ Robin
 ***
 
 ## Forest fires
-Silver
+Silver, Kristofer
 ***
 
 ## Reusable / Renewable
-`Andre`
+
 ***
 
 ## Dangered animals ETC
@@ -38,5 +38,5 @@ Taaniel
 ***
 
 ## Global warming
-Silver
+Silver, Kristofer
 ***
