@@ -10,11 +10,11 @@
 ***
 
 ## Deforestation and Forest Loss
-Ken-Martti
+Ken-Meelis
 ***
 
 ## Fossil fuel problem
-Robin
+`Robin`
 ***
 
 ## Forest fires
