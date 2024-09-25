@@ -17,7 +17,8 @@
 ***
 
 ## Deforestation and Forest Loss
-`Ken`[deforest-Ken.pdf](https://github.com/user-attachments/files/17127747/deforest.pdf) `Kristofer` `Robin`
+`Ken`[deforest-Ken.pdf](https://github.com/user-attachments/files/17127747/deforest.pdf) `Kristofer`[Forest loss.pdf](https://github.com/user-attachments/files/17127834/Forest.loss.pdf)
+ `Robin`
 ***
 
 ## Fossil fuel problem
@@ -57,4 +58,5 @@
 `Silver`
 [Global warming.pdf](https://github.com/user-attachments/files/17127600/Global.warming.pdf)
  `Kristofer`
+[Global warming.pdf](https://github.com/user-attachments/files/17127825/Global.warming.pdf)
 ***
