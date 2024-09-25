@@ -3,6 +3,8 @@
 
 ## Nuclear power plant maps + information
 `Oliver`
+[Nuclear.pdf](https://github.com/user-attachments/files/17127374/Nuclear.pdf)
+ 
 ***
 
 ## Destoryed/Sinked ships and planes
