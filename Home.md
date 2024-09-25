@@ -47,6 +47,5 @@
 ***
 
 ## Global warming
-`Silver` 
-[Global warming.pdf](https://github.com/user-attachments/files/17127498/Global.warming.pdf)`Kristofer`
+`Silver`[Global warming.pdf](https://github.com/user-attachments/files/17127498/Global.warming.pdf) `Kristofer`
 ***
