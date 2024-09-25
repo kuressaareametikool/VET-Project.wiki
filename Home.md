@@ -6,7 +6,7 @@
 ***
 
 ## Destoryed/Sinked ships and planes
-Kätlin
+`Kätlin`
 ***
 
 ## Deforestation and Forest Loss
@@ -22,11 +22,11 @@ Silver, Kristofer
 ***
 
 ## Reusable / Renewable
-`andre`
+`jürgen`
 ***
 
 ## Dangered animals ETC
-Emily
+`Emily`
 ***
 
 ## Ocean issues
