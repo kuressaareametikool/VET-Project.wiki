@@ -17,8 +17,6 @@
 
 ## Deforestation and Forest Loss
 `Ken` `Kristofer` `Robin`
-[deforest-Ken.pdf](https://github.com/user-attachments/files/17127514/deforest.pdf)
-
 ***
 
 ## Fossil fuel problem
@@ -26,15 +24,14 @@
 ***
 
 ## Forest fires
-`Kaspar` `Silver`[FOREST FIRE.pdf](https://github.com/user-attachments/files/17127501/FOREST.FIRE.pdf) `Taaniel`
-[Kaspar Forest fires .pdf](https://github.com/user-attachments/files/17127478/Automaattaastesalvestus.Dokument1.pdf)
+`Kaspar`
+`Silver`
+`Taaniel` [Forest Fires.pdf](https://github.com/user-attachments/files/17127529/Forest.Fires.pdf)
 
 ***
 
 ## Reusable / Renewable
 `jürgen` `andre`
-[Reusable  Renewable jürgen .pdf](https://github.com/user-attachments/files/17127507/Reusable.Renewable.jurgen.pdf)
-
 ***
 
 ## Dangered animals ETC
@@ -42,7 +39,7 @@
 ***
 
 ## Ocean issues
-`Taaniel` 
+`Taaniel` [Ocean Issues.pdf](https://github.com/user-attachments/files/17127526/Ocean.Issues.pdf)
 `Kätlin`
 ***
 
@@ -52,5 +49,5 @@
 ***
 
 ## Global warming
-`Silver`[Global warming.pdf](https://github.com/user-attachments/files/17127498/Global.warming.pdf) `Kristofer`
+`Silver` `Kristofer`
 ***
