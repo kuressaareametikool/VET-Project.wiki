@@ -10,6 +10,7 @@
 
 ## Destoryed/Sinked ships and planes
 `Kätlin`
+`Oliver`
 ***
 
 ## Deforestation and Forest Loss
