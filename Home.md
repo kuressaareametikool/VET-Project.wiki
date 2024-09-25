@@ -11,8 +11,6 @@
 ## Destoryed/Sinked ships and planes
 `Kätlin`
 `Oliver`
-[Ships and planes Oliver.pdf](https://github.com/user-attachments/files/17127467/Ships.and.planes.Oliver.pdf)
-
 ***
 
 ## Deforestation and Forest Loss
@@ -25,12 +23,13 @@
 
 ## Forest fires
 `Kaspar` `Silver` `Taaniel`
-[Automaattaastesalvestus Dokument1.pdf](https://github.com/user-attachments/files/17127478/Automaattaastesalvestus.Dokument1.pdf)
 
 ***
 
 ## Reusable / Renewable
 `jürgen` `andre`
+[Reusable  Renewable jürgen .pdf](https://github.com/user-attachments/files/17127485/Reusable.Renewable.jurgen.pdf)
+
 ***
 
 ## Dangered animals ETC
