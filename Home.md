@@ -25,6 +25,7 @@
 
 ## Forest fires
 `Kaspar` `Silver`[FOREST FIRE.pdf](https://github.com/user-attachments/files/17127501/FOREST.FIRE.pdf) `Taaniel`
+[Kaspar Forest fires .pdf](https://github.com/user-attachments/files/17127478/Automaattaastesalvestus.Dokument1.pdf)
 
 ***
 
