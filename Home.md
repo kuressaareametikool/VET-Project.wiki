@@ -34,7 +34,8 @@
 ***
 
 ## Ocean issues
-`Taaniel` `Kätlin`
+`Taaniel` 
+`Kätlin`
 ***
 
 ## Over consumption
