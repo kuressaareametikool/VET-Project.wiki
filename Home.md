@@ -16,11 +16,11 @@
 ***
 
 ## Fossil fuel problem
-`Robin` `Taaniel`
+`Robin` 
 ***
 
 ## Forest fires
-`Kaspar` `Silver`
+`Kaspar` `Silver` `Taaniel`
 ***
 
 ## Reusable / Renewable
